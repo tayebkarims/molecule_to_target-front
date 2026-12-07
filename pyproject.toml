@@ -1,0 +1,9 @@
+[project]
+name = "molecule-to-target-front"
+version = "0.1.0"
+description = "A Streamlit front-end for the Molecule_to_target project"
+readme = "README.md"
+requires-python = ">=3.12.9"
+dependencies = [
+    "streamlit>=1.68.0",
+]
