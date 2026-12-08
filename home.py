@@ -78,9 +78,9 @@ with col1:
         url_api_predict = f"{url}/prediction"
 
         params = {
-            "smile" : smile,
-            "list_recepteur" : recepteur,
-            "std_type" : std_type
+            "smile" : option_smile,
+            "list_recepteur" : option_recepteur,
+            "std_type" : option_std_type
         }
 
         response = requests.get(url_api_predict, params=params)
