@@ -45,19 +45,19 @@ with col1:
 """
 )
 
-    option = st.selectbox(
+    option_recepteur = st.selectbox(
         "Choisizer sur quelles recepteur vous voulez tester ?",
         recepteur,
     )
     st.write(':orange[La recepteur choisie est :] ')
-    st.badge(option, icon=":material/check:", color="green")
+    st.badge(option_recepteur, icon=":material/check:", color="green")
 
-    std_type = st.selectbox(
+    option_std_type = st.selectbox(
             "Choisizer sur quelles recepteur vous voulez tester ?",
             std_type,
         )
     st.write(':orange[La recepteur choisie est :] ')
-    st.badge(option, icon=":material/check:", color="green")
+    st.badge(option_std_type, icon=":material/check:", color="green")
 
     if st.button('Prediction'):
         # print is visible in the server output, not in the page
