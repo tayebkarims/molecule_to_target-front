@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12.9"
 dependencies = [
     "ipython-genutils>=0.2.0",
+    "plotly>=7.2.0",
     "rdkit>=2026.9.3",
     "stmol>=0.0.9",
     "streamlit>=1.68.0",
