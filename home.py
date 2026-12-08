@@ -85,7 +85,7 @@ with col1:
 
         response = requests.get(url_api_predict, params=params)
 
-        data = response.json()
+        #data = response.json()
 
         st.write(f"Code statut : {response.status_code}" )
         st.write(f"Contenue de la reponse : {response.text}" )
