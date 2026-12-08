@@ -75,7 +75,7 @@ with col1:
 
 
 
-        url_api_predict = f"{url}/prediction"
+        url = st.secrets["URL"]
 
         params = {
             "smile" : option_smile,
@@ -83,10 +83,10 @@ with col1:
             "std_type" : option_std_type
         }
 
-        response = requests.get(url_api_predict, params=params)
+        response = requests.get(url, params=params)
 
         #data = response.json()
-        st.write(f"url: {url_api_predict}" )
+        st.write(f"url: {url}" )
         st.write(f"params: {params}" )
         #st.write(f"data: {data}" )
         st.write(f"Code statut : {response.status_code}" )
