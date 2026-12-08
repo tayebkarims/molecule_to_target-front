@@ -67,7 +67,7 @@ with col1:
 
 
 
-        url_api_predict = f"{url}/prediction{}"
+        url_api_predict = f"{url}/prediction"
 
         params = {
             "smile" : smile,
