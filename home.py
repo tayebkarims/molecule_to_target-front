@@ -73,7 +73,7 @@ with col1:
         reponse = requests.get(url_api_predict(params))
 
         data = reponse.json()
-        
+
 
 
         st.badge("8.5", icon=":material/check:", color="green")
@@ -124,3 +124,59 @@ with col2:
 
     else:
         st.error('Le Smile entre est invalide')
+
+fig = jauge(8.4)
+fig.show()
+
+
+import plotly.graph_objects as go
+
+PALIERS = [
+    (9, "Ultra-puissant", "#9FE1CB", "#0F6E56"),
+    (8, "Très puissant",  "#E1F5EE", "#15805E"),
+    (7, "Puissant",       "#FAF2DD", "#854F0B"),
+    (6, "Modéré",         "#F7E9DD", "#993C1D"),
+    (0, "Faible",         "#F4ECEB", "#A32D2D"),
+]
+
+AXE_MIN, AXE_MAX = 3, 12
+
+
+def palier(pchembl):
+    """Renvoie (seuil, libelle, couleur de bande, couleur de trait)."""
+    return next((p for p in PALIERS if pchembl >= p[0]), PALIERS[-1])
+
+
+def jauge(pchembl):
+    """Jauge e cinq bandes, arc dans la couleur du palier atteint."""
+    _, libelle, _, trait = palier(pchembl)
+
+    # Construit les bandes dynamiquement depuis PALIERS
+    paliers_tries = sorted(PALIERS, key=lambda p: p[0])
+    bornes = [AXE_MIN] + [p[0] for p in paliers_tries[1:]] + [AXE_MAX]
+    steps = [
+        {"range": [bornes[i], bornes[i + 1]], "color": paliers_tries[i][2]}
+        for i in range(len(paliers_tries))
+    ]
+
+    figure = go.Figure(
+        go.Indicator(
+            mode="gauge+number",
+            value=pchembl,
+            number={"suffix": " pChEMBL", "font": {"size": 32}},
+            title={"text": libelle, "font": {"size": 17, "color": trait}},
+            gauge={
+                "axis": {"range": [AXE_MIN, AXE_MAX], "tickvals": bornes},
+                "bar": {"color": trait, "thickness": 0.7},
+                "steps": steps,
+            },
+        )
+    )
+    figure.update_layout(height=260, margin=dict(t=55, b=10, l=30, r=30))
+    return figure
+
+
+# Exemple d'utilisation
+if __name__ == "__main__":
+    fig = jauge(8.4)
+    fig.show()
