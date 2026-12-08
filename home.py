@@ -104,7 +104,7 @@ with col2:
 
     #if smile: # Si un SMILES est entre
     # 1. Generation de la molecule (Ligand) avec RDKit
-    mol = Chem.MolFromSmiles(smile)
+    mol = Chem.MolFromSmiles(option_smile)
 
     if mol is not None:
         mol = Chem.AddHs(mol)
