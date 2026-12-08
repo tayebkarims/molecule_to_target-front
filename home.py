@@ -83,21 +83,23 @@ with col1:
             "std_type" : option_std_type
         }
 
-        response = requests.get(url, params=params)
+        response = requests.get(f"{url}/prediction", params=params)
 
         data = response.json()
 
-        st.write(f"url: {url}" )
-        st.write(f"params: {params}" )
-        st.write(f"data: {data}" )
-        st.write(f"Code statut : {response.status_code}" )
-        st.write(f"Contenue de la reponse : {response.text}" )
+        # st.write(f"url: {url}/prediction" )
+        # st.write(f"params: {params}" )
+        # st.write(f"data: {data}" )
+        # st.json(data)
+        # st.write(f"prediction: {data["pchembl_predit"]}")
+        # st.write(f"Code statut : {response.status_code}" )
+        # st.write(f"Contenue de la reponse : {response.text}" )
+
+        prediction = data["pchembl_predit"]
 
 
 
-
-
-        st.badge(response.text, icon=":material/check:", color="green")
+        st.badge(f"{prediction:2f}", icon=":material/check:", color="green")
     else:
         st.write('I was not clicked 😞')
 
