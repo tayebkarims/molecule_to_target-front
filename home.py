@@ -75,11 +75,12 @@ with col1:
             "std_type" : std_type
         }
 
-        reponse = requests.get(url_api_predict, params=params)
+        response = requests.get(url_api_predict, params=params)
 
-        data = reponse.json()
+        data = response.json()
 
-
+        st.write(f"Code statut : {response.status_code}" )
+        st.write(f"Contenue de la reponse : {response.text}" )
 
 
 
