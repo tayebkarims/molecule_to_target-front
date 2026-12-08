@@ -70,9 +70,10 @@ with col1:
             "list_recepteur" : recepteur,
             "std_type" : std_type
         }
-        reponse = requests.get(url_api_predict)
+        reponse = requests.get(url_api_predict(params))
 
         data = reponse.json()
+        
 
 
         st.badge("8.5", icon=":material/check:", color="green")
