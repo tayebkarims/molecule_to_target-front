@@ -68,7 +68,7 @@ with col1:
         params = {
             "smile" : smile,
             "list_recepteur" : list_recepteur,
-            "std_type" =
+            "std_type" : list_std_type
         }
         reponse = requests.get(url_api_predict)
 
