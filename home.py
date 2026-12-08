@@ -125,8 +125,7 @@ with col2:
     else:
         st.error('Le Smile entre est invalide')
 
-fig = jauge(8.4)
-fig.show()
+
 
 
 import plotly.graph_objects as go
@@ -176,7 +175,11 @@ def jauge(pchembl):
     return figure
 
 
-# Exemple d'utilisation
-if __name__ == "__main__":
-    fig = jauge(8.4)
-    fig.show()
+fig = jauge(8.4)
+fig.show()
+
+
+# # Exemple d'utilisation
+# if __name__ == "__main__":
+# fig = jauge(8.4)
+# fig.show()
