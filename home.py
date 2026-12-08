@@ -79,7 +79,7 @@ with col1:
 
         params = {
             "smile" : option_smile,
-            "list_recepteur" : option_recepteur,
+            "recepteur" : option_recepteur,
             "std_type" : option_std_type
         }
 
