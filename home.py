@@ -85,11 +85,11 @@ with col1:
 
         response = requests.get(url, params=params)
 
-        #data = response.json()
+        data = response.json()
 
         st.write(f"url: {url}" )
         st.write(f"params: {params}" )
-        #st.write(f"data: {data}" )
+        st.write(f"data: {data}" )
         st.write(f"Code statut : {response.status_code}" )
         st.write(f"Contenue de la reponse : {response.text}" )
 
