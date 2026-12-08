@@ -4,10 +4,18 @@ from rdkit import Chem
 from rdkit.Chem import AllChem
 from stmol import showmol
 import py3Dmol
+import streamlit as st
+import requests
+
+
+url = st.secrets["URL"]
+
+url_api_predict = f"{url}/prediction"
+
+
+
 
 st.header(" Molecule To Target - Binding Affinity Prédictor", divider=True)
-
-
 
 st.markdown(
     """
@@ -15,6 +23,8 @@ st.markdown(
 
 """
 )
+
+
 
 col1, col2 = st.columns(2)
 
@@ -47,7 +57,16 @@ with col1:
         st.write('I was clicked 🎉')
         st.write("D'apres notre model l'affinite entre la molecule et le recepteur est de : ")
 
-        
+        params = {
+            smile,
+            list_recepteur,
+            type=
+        }
+        reponse = requests.get(url_api_predict)
+
+        data = reponse.json()
+
+
         st.badge("8.5", icon=":material/check:", color="green")
     else:
         st.write('I was not clicked 😞')
