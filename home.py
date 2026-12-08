@@ -113,7 +113,7 @@ with col2:
 
 
             # 4. Affichage dans Streamlit
-            showmol(view, height=100, width=300)
+            showmol(view, height=150, width=300)
 
             st.text("Visualisation 3D du Recepteur:")
 
