@@ -29,10 +29,10 @@ st.markdown(
 col1, col2 = st.columns(2)
 
 with col1:
-    smile = st.text_input('Proposer une Molecule au format :orange[**SMILE**] : ', '(CC(=O)Oc1ccccc1C(=O)O)')
+    # smile = st.text_input('Proposer une Molecule au format :orange[**SMILE**] : ', '(CC(=O)Oc1ccccc1C(=O)O)')
 
-    st.write(':orange[La molecule choisie est :] ')
-    st.badge(smile, icon=":material/check:", color="green")
+    # st.write(':orange[La molecule choisie est :] ')
+    # st.badge(smile, icon=":material/check:", color="green")
 
     smile = ("CC(=O)OC1=CC=CC=C1C(=O)O","CC(=O)O","CN1C=NC2=C1C(=O)N(C(=O)N2C)C")
 
