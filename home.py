@@ -98,7 +98,7 @@ with col2:
             mol_block = Chem.MolToMolBlock(mol)
 
             #Creation de la vue py3Dmol
-            view = py3Dmol.view(width=300, height=100)
+            view = py3Dmol.view(width=300, height=150)
             # Le modele 1 sera la molecule (puisqu'elle est ajoutee en second)
             view.addModel(mol_block, 'mol')
 
