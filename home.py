@@ -90,7 +90,7 @@ with col1:
         st.write(f"params: {params}" )
         #st.write(f"data: {data}" )
         st.write(f"Code statut : {response.status_code}" )
-        st.write(f"Contenue de la reponse : {response.text}" )
+        st.write(f"Contenue de la reponse : {response.text[3]}" )
 
 
 
