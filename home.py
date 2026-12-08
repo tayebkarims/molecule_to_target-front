@@ -10,12 +10,12 @@ import requests
 
 url = st.secrets["URL"]
 
-url_api_predict = f"{url}/prediction"
 
 
 
 
-st.header(" Molecule To Target - Binding Affinity Prédictor", divider=True)
+
+st.header(" Molecule To Target - Binding Affinity Predictor", divider=True)
 
 st.markdown(
     """
@@ -65,14 +65,23 @@ with col1:
         st.write('I was clicked 🎉')
         st.write("D'apres notre model l'affinite entre la molecule et le recepteur est de : ")
 
+
+
+        url_api_predict = f"{url}/prediction{}"
+
         params = {
             "smile" : smile,
             "list_recepteur" : recepteur,
             "std_type" : std_type
         }
-        reponse = requests.get(url_api_predict(params))
+
+        reponse = requests.get(url_api_predict, params=params)
 
         data = reponse.json()
+
+
+
+
 
 
 
