@@ -94,7 +94,7 @@ with col1:
         # st.write(f"prediction: {data["pchembl_predit"]}")
         # st.write(f"Code statut : {response.status_code}" )
         # st.write(f"Contenue de la reponse : {response.text}" )
-
+        
         prediction = data["pchembl_predit"]
 
 
