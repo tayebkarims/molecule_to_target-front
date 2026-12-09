@@ -53,13 +53,13 @@ with col1:
             "Choisizer sur quelles recepteur vous voulez tester ?",
             std_type,
         )
-    st.write(':orange[La recepteur choisie est :] ')
+    st.write(":orange[Le type d'experience choisie est :] ")
     st.badge(option_std_type, icon=":material/check:", color="green")
 
     if st.button('Prediction'):
         # print is visible in the server output, not in the page
         print('button clicked!')
-        st.write('I was clicked 🎉')
+        st.write('Vous avez fait une prediction 🎉')
 
         url = st.secrets["URL"]
         params = {
