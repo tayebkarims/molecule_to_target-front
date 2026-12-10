@@ -36,7 +36,7 @@ col1, col2 = st.columns(2)
 
 with col1:
     st.markdown(
-      "**📖 Aide :** [Documentation utilisateur](https://github.com)"
+      "**📖 Aide :** [Documentation utilisateur](https://github.com/gabderivoire-ui/molecule_to_target/blob/master/README.md)"
     )
 
 
