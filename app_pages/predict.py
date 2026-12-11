@@ -52,7 +52,7 @@ with col1:
 
     #else:
     option_smile = st.selectbox(
-                "Choisissez la molécule a tester ",
+                "Choisissez la molécule à tester ",
                 dictionnaire_smile,
             )
 
